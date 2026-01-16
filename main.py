@@ -1,1 +1,5 @@
-a = 124312
+def parseCommand(command):
+    commandList = command.split(' ')
+    return commandList
+
+parseCommand(COMMAND)
